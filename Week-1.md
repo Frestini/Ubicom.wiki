@@ -27,6 +27,7 @@
 
 ***
 
+
 # >20 vragen voor de doelgroep van gekozen problematische overgangen (individueel)
 
 1. Hoe komt het dat je niks doet aan je huiswerk?
@@ -52,3 +53,28 @@
 1. Wat zou je kiezen, vroeg opstaan om je huiswerk te maken of laat opblijven om het te maken? En waarom?
 
 ***
+
+
+# >Vijf flows voor testcase (individueel)
+
+1. Experiment opzetten
+1. Probe
+1. Enquête
+1. Interview
+1. Dagboek
+1. Moodboard
+1. Customer journey
+1. Superheld-methode (Als jij een superheld was, hoe pak jij dit aan)
+
+***
+
+
+# Welke waarneembare gedragingen kan de Q-Edison opwekken bij de doelgroep?
+
+## Problematische overgang van doelgroep: Niets doen aan je huiswerk – Huiswerk gedaan hebben
+
+1. Hij kan beloningen brengen
+1. Hij kan de tijd bijhouden
+1. Hij kan de doelgroep irriteren met geluidjes en bewegingen als hij geen huiswerk maakt
+1. Hij kan afleidingen voorkomen
+1. Hij kan het FM-signaal onderscheppen van de tv en hierop acteren(irritant doen bij te vroeg stoppen)
