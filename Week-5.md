@@ -11,7 +11,7 @@
 
 > De "pivot" is een begrip uit Lean Startup. In grote lijnen betekent het dat je met je opgebouwde kennis en technologie een compleet nieuw concept opzet. Dit in het geval dat je concept niet blijkt te werken.`
 
-> `Bedenk voor jullie concept een aantal mogelijke pivots. Rangschik ze op mogelijk succes. Ontdek in welk deel van jullie bestaande kennis, concept en technologie de grootste waarde ligt. Kun je die nog versterken?`
+> Bedenk voor jullie concept een aantal mogelijke pivots. Rangschik ze op mogelijk succes. Ontdek in welk deel van jullie bestaande kennis, concept en technologie de grootste waarde ligt. Kun je die nog versterken?
 > `Handvatten voor het bedenken van pivots: de periodic table of enchantment of lijst van branches en beroepen`
 
 > `Voorbeelden van pivots`
