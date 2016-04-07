@@ -78,3 +78,10 @@ _Problematische overgang van doelgroep: Niets doen aan je huiswerk – Huiswerk 
 1. Hij kan de doelgroep irriteren met geluidjes en bewegingen als hij geen huiswerk maakt
 1. Hij kan afleidingen voorkomen
 1. Hij kan het FM-signaal onderscheppen van de tv en hierop acteren(irritant doen bij te vroeg stoppen)
+
+## Wat zijn de beperkingen van de Q Edison?
+
+1. Geen inzicht in ruimte
+1. Actieve houding van doelgroep verwachten, doelgroep zal moeten mee werken met het voorgeprogrammeerde programma.
+1. Alles moet vooraf geprogrammeerd zijn, veranderingen in situatie kan hij niet herkennen.
+1. Hij heeft geen besef over de gevoelens van de doelgroep, student kan situaties mee maken waardoor de aandacht ergens anders zit.
