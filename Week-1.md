@@ -1,7 +1,7 @@
 # Ontwerpuitdagingen, vragen, testontwerp
 
-Wakker, Slapen
-Koud, Warm
+0 Wakker, Slapen
+0 Koud, Warm
 Droog, nat
 Thuis, school
 Niks te eten, een bord vol eten
