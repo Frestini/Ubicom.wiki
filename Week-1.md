@@ -1,7 +1,7 @@
 # Ontwerpuitdagingen, vragen, testontwerp
 
-0 Wakker, Slapen
-0 Koud, Warm
+Wakker, Slapen
+Koud, Warm
 Droog, nat
 Thuis, school
 Niks te eten, een bord vol eten
@@ -24,3 +24,4 @@ Rennen om de bus te halen, uitgeput zwaar ademend in de bus zitten
 Dorst hebben in de les, water scoren in de omgeving
 Een schoolmodule behalen, falen en moeten herkansen
 Alleen op de bank, chillen met vrienden
+***
