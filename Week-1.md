@@ -1,4 +1,4 @@
-# >20 Problematische overgangen 
+## >20 Problematische overgangen 
 
 1. Wakker, Slapen
 1. Koud, Warm
@@ -28,7 +28,7 @@
 ***
 
 
-# >20 vragen voor de doelgroep van gekozen problematische overgangen (individueel)
+## >20 vragen voor de doelgroep van gekozen problematische overgangen (individueel)
 
 1. Hoe komt het dat je niks doet aan je huiswerk?
 1. Wat doe je liever naast je huiswerk?
@@ -55,7 +55,7 @@
 ***
 
 
-# >Vijf flows voor testcase (individueel)
+## >Vijf flows voor testcase (individueel)
 
 1. Experiment opzetten
 1. Probe
@@ -69,7 +69,7 @@
 ***
 
 
-# Welke waarneembare gedragingen kan de Q-Edison opwekken bij de doelgroep?
+## Welke waarneembare gedragingen kan de Q-Edison opwekken bij de doelgroep?
 
 _Problematische overgang van doelgroep: Niets doen aan je huiswerk – Huiswerk gedaan hebben_
 
