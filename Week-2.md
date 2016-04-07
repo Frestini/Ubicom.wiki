@@ -10,7 +10,7 @@
 
 ## Testontwerp
 
-beschrijf de variabelen
-beschrijf manieren waarop het fout kan gaan
-beschrijf meer dan vijf verschillende testopstellingen, waarbij je verschillende zintuigen en sensoren gebruikt
-bedenk zelf een (binnen je team) unieke manier om je testontwerp nog te verfijnen/professionaliseren.
+* beschrijf de variabelen
+* beschrijf manieren waarop het fout kan gaan
+* beschrijf meer dan vijf verschillende testopstellingen, waarbij je verschillende zintuigen en sensoren gebruikt
+* bedenk zelf een (binnen je team) unieke manier om je testontwerp nog te verfijnen/professionaliseren.
