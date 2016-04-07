@@ -5,7 +5,7 @@
 
 * Identificeer en beschrijf een aanname die je doet
 
-* Bedenk een testopstelling om je aanname te falcifiëren; te bewijzen dat je ongelijk hebt
+* Bedenk een testopstelling om je aanname te falsifiëren; te bewijzen dat je ongelijk hebt
 
 
 ***
