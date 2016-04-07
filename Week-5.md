@@ -12,15 +12,15 @@
 > De "pivot" is een begrip uit Lean Startup. In grote lijnen betekent het dat je met je opgebouwde kennis en technologie een compleet nieuw concept opzet. Dit in het geval dat je concept niet blijkt te werken.`
 
 > Bedenk voor jullie concept een aantal mogelijke pivots. Rangschik ze op mogelijk succes. Ontdek in welk deel van jullie bestaande kennis, concept en technologie de grootste waarde ligt. Kun je die nog versterken?
-> `Handvatten voor het bedenken van pivots: de periodic table of enchantment of lijst van branches en beroepen`
+> Handvatten voor het bedenken van pivots: de periodic table of enchantment of lijst van branches en beroepen
 
-> `Voorbeelden van pivots`
+> Voorbeelden van pivots
 
-> `Pinterest, Twitter, Android, Groupon, Nokia`
-> `14 famous pivots`
-> `15 greatest tech pivots`
-> `11 pivots`
-> `door te bedenken hoe je dezelfde apparatuur en kennis op een andere manier kunt inzetten, ontdek je welke aspecten waardevol zijn. En dat kan jou weer helpen om voortaan bij het ontwerp (of resterende schoolwerk) te focussen op waardevolle producten.
+> Pinterest, Twitter, Android, Groupon, Nokia
+> 14 famous pivots
+> 15 greatest tech pivots
+> 11 pivots
+> door te bedenken hoe je dezelfde apparatuur en kennis op een andere manier kunt inzetten, ontdek je welke aspecten waardevol zijn. En dat kan jou weer helpen om voortaan bij het ontwerp (of resterende schoolwerk) te focussen op waardevolle producten.
 
 ## Arduino - pc interface
 
