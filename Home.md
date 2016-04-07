@@ -1,1 +1,5 @@
-Welcome to the Ubicom wiki!
+Hallo,
+
+Welkom op de Wiki van Roland Schörgers! 
+
+# *Belangrijk Ubicom herkanser!
