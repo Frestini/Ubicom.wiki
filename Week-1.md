@@ -71,7 +71,7 @@
 
 # Welke waarneembare gedragingen kan de Q-Edison opwekken bij de doelgroep?
 
-## Problematische overgang van doelgroep: Niets doen aan je huiswerk – Huiswerk gedaan hebben
+_Problematische overgang van doelgroep: Niets doen aan je huiswerk – Huiswerk gedaan hebben_
 
 1. Hij kan beloningen brengen
 1. Hij kan de tijd bijhouden
