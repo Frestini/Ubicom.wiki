@@ -1,9 +1,11 @@
 ## Probleem opdelen
 
-### Een diagram om van A naar B te komen
+### Beschrijf in een stroomdiagram een unieke manier om van bovengenoemd begin naar het doel te komen.
 ![Diagram](https://scontent.xx.fbcdn.net/hphotos-xap1/t31.0-8/12983234_1038734609552962_822430482565376205_o.jpg)
 
-### Een omschrijving van een test die bewijst dat je het fout hebt
+### Identificeer en beschrijf een aanname die je doet
+
+### Bedenk een testopstelling om je aanname te falcifiëren; te bewijzen dat je ongelijk hebt
 
 
 ***
