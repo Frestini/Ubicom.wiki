@@ -1,4 +1,4 @@
-# >20 Ontwerpuitdagingen, vragen, testontwerp
+# >20 Problematische overgangen 
 
 1. Wakker, Slapen
 1. Koud, Warm
@@ -24,5 +24,31 @@
 1. Dorst hebben in de les, water scoren in de omgeving
 1. Een schoolmodule behalen, falen en moeten herkansen
 1. Alleen op de bank, chillen met vrienden
+
+***
+
+# >20 vragen voor de doelgroep van gekozen problematische overgangen (individueel)
+
+1. Hoe komt het dat je niks doet aan je huiswerk?
+1. Wat doe je liever naast je huiswerk?
+1. Als je bezig bent met je huiswerk, hoe pak je dit aan?
+1. Hoeveel uur denk jij aan je huiswerk per dag te kunnen zitten?
+1. Hoe zou jij het liefst je huiswerk maken?
+1. Bereid jij je voor voordat je begint met je huiswerk? Bijvoorbeeld muziek op zetten.
+1. Wanneer start jij met je huiswerk?
+1. In wat voor omgeving maak jij je huiswerk het liefst? 
+1. In welke omgeving doe jij het meest aan je huiswerk?
+1. Waarom maak jij je huiswerk?
+1. Twijfel je tijdens het huiswerk maken of het voldoende is?
+1. Wat zijn situaties waarop jij makkelijk je huiswerk uitstelt?
+1. Wanneer maak jij je huiswerk gelijk?
+1. Wat vind jij van huiswerk?
+1. Wanneer raak jij gedemotiveerd tijdens het huiswerk maken?
+1. Wat motiveert jou tot huiswerk maken?
+1. Hoe veel pauzes neem jij tijdens het huiswerk maken?
+1. Wat lijd jou af tijdens het huiswerk maken?
+1. Hoe lang is je concentratieboog?
+1. Hoe plan jij je huiswerk in?
+1. Wat zou je kiezen, vroeg opstaan om je huiswerk te maken of laat opblijven om het te maken? En waarom?
 
 ***
