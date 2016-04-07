@@ -2,6 +2,7 @@
 
 * Laat de LED knipperen op de Q Edison én op de ingebouwde LED op een Arduino.
 
+`
 // the setup function runs once when you press reset or power the board  
 void setup() {  
   // initialize digital pin 13 as an output.  
@@ -14,6 +15,7 @@ void loop() {
   digitalWrite(13, LOW);    // turn the LED off by making the voltage LOW  
   delay(1000);              // wait for a second  
 }  
+`
 
 * Laat bij beiden de LED snel knipperen
  
