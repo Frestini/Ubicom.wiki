@@ -10,7 +10,8 @@
 
 * Wat zijn de overeenkomsten en verschillen tussen de Q Edison en de Arduino? 
 
-
+## Arduino: can you feel me?
+* Kies vijf concrete sensoren om te verkennen. Beschrijf wat ze kunnen en wat je ermee zou kunnen voor jouw concept
 
 
 ## Probleem opdelen
