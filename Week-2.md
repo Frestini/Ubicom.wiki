@@ -21,14 +21,23 @@ Het uiterlijk en de hardware, Plus het feit dat de Arduinio te customizen is, wa
 * Kies vijf concrete sensoren om te verkennen. Beschrijf wat ze kunnen en wat je ermee zou kunnen voor jouw concept
 
 _Temperatuursensor_
+
 Met deze sensor kan de temperatuur gemeten worden van bijvoorbeeld, ruimtes, vloeistoffen, lichaamstemperatuur etc. Door gebruik te maken van deze sensor kunnen bepaalde acties die de Arduinio moet uitvoeren beïnvloed worden. Uit uitgevoerde testen en deskresearch zijn wij als team erachter gekomen dat de temperatuur van een ruimte invloed heeft op het gedrag van de gebruiker. Bij een te koude of te warme ruimte tijdens het studeren handelt de student anders, de tempratuursensor zou hierin een rol kunnen spelen.
 
 _Druksensor_
+
 Deze sensor meet het aantal gewicht wat word uitgevoerd op de sensor. Door gebruik te maken van deze sensor kunnen bepaalde acties die de Arduinio moet uitvoeren beïnvloed worden. De handeling van een gebruiker voorspelt in vele gevallen zijn emotie, een geïrriteerd iemand zal eerder met veel kracht de handeling uitvoeren dan een vrolijk iemand. Door gebruik te maken van deze sensor in ons concept, zouden we de emotionele toestand van de gebruiker te weten kunnen komen. (optie voor concept)
 
 _Bewegingssensor_
+
 Deze sensor detecteert de beweging in de ruimte waar hij geplaatst word. Door gebruik te maken van deze sensor kunnen bepaalde acties die de Arduinio moet uitvoeren beïnvloed worden. Zo zou voor ons concept de sensor geplaatst kunnen worden op het bureau waar de student zijn huiswerk zal uitvoeren, hierdoor kan ons concept device uit zich zelf communiceren met de student en het voorgeprogameerde progamma starten, zonder dat de student hiervoor iets hoeft te doen.
 
+_Lichtsensor_
+
+Deze sensor meet het aantal lumen in de geplaatste ruimte. Door gebruik te maken van deze sensor kunnen bepaalde acties die de Arduinio moet uitvoeren beïnvloed worden. Uit testen en deskresearch zijn wij als team er achter gekomen dat licht invloed heeft op het studiegedrag, zo word een student sneller moe in een donkere ruimte. De sensor zou in ons concept de intensiteit van het licht kunnen veranderen, al zal de student dan al zelf smart-verlichting moeten hebben waar het device mee moet kunnen communiceren.
+
+_Hartslagsensor_
+Deze sensor meet de hartslag van de persoon die hem gebruikt. Door gebruik te maken van deze sensor kunnen bepaalde acties die de Arduinio moet uitvoeren beïnvloed worden. De Hartslag van een student vertelt veel over zijn acties, zo is bekend dat bij een lage hartslag de persoon waarschijnlijk slaapt. Iets wat niet de bedoeling is tijdens het studeren, maar je gedachten wel vaak naar uitgaan(Tenminste, Bij mij!). Hierop zou de sensor kunnen inspelen door bijvoorbeeld een geluidje af te spelen.
 
 
 ## Probleem opdelen
