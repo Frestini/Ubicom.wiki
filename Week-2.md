@@ -37,6 +37,7 @@ _Lichtsensor_
 Deze sensor meet het aantal lumen in de geplaatste ruimte. Door gebruik te maken van deze sensor kunnen bepaalde acties die de Arduinio moet uitvoeren beïnvloed worden. Uit testen en deskresearch zijn wij als team er achter gekomen dat licht invloed heeft op het studiegedrag, zo word een student sneller moe in een donkere ruimte. De sensor zou in ons concept de intensiteit van het licht kunnen veranderen, al zal de student dan al zelf smart-verlichting moeten hebben waar het device mee moet kunnen communiceren.
 
 _Hartslagsensor_
+
 Deze sensor meet de hartslag van de persoon die hem gebruikt. Door gebruik te maken van deze sensor kunnen bepaalde acties die de Arduinio moet uitvoeren beïnvloed worden. De Hartslag van een student vertelt veel over zijn acties, zo is bekend dat bij een lage hartslag de persoon waarschijnlijk slaapt. Iets wat niet de bedoeling is tijdens het studeren, maar je gedachten wel vaak naar uitgaan(Tenminste, Bij mij!). Hierop zou de sensor kunnen inspelen door bijvoorbeeld een geluidje af te spelen.
 
 
@@ -46,6 +47,7 @@ Deze sensor meet de hartslag van de persoon die hem gebruikt. Door gebruik te ma
 ![Diagram](https://scontent.xx.fbcdn.net/hphotos-xap1/t31.0-8/12983234_1038734609552962_822430482565376205_o.jpg)
 
 * Identificeer en beschrijf een aanname die je doet
+
 
 
 * Bedenk een testopstelling om je aanname te falsifiëren; te bewijzen dat je ongelijk hebt
