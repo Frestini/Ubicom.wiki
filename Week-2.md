@@ -20,6 +20,16 @@ Het uiterlijk en de hardware, Plus het feit dat de Arduinio te customizen is, wa
 ## Arduino: can you feel me?
 * Kies vijf concrete sensoren om te verkennen. Beschrijf wat ze kunnen en wat je ermee zou kunnen voor jouw concept
 
+_Temperatuursensor_
+Met deze sensor kan de temperatuur gemeten worden van bijvoorbeeld, ruimtes, vloeistoffen, lichaamstemperatuur etc. Door gebruik te maken van deze sensor kunnen bepaalde acties die de Arduinio moet uitvoeren beïnvloed worden. Uit uitgevoerde testen en deskresearch zijn wij als team erachter gekomen dat de temperatuur van een ruimte invloed heeft op het gedrag van de gebruiker. Bij een te koude of te warme ruimte tijdens het studeren handelt de student anders, de tempratuursensor zou hierin een rol kunnen spelen.
+
+_Druksensor_
+Deze sensor meet het aantal gewicht wat word uitgevoerd op de sensor. Door gebruik te maken van deze sensor kunnen bepaalde acties die de Arduinio moet uitvoeren beïnvloed worden. De handeling van een gebruiker voorspelt in vele gevallen zijn emotie, een geïrriteerd iemand zal eerder met veel kracht de handeling uitvoeren dan een vrolijk iemand. Door gebruik te maken van deze sensor in ons concept, zouden we de emotionele toestand van de gebruiker te weten kunnen komen. (optie voor concept)
+
+_Bewegingssensor_
+Deze sensor detecteert de beweging in de ruimte waar hij geplaatst word. Door gebruik te maken van deze sensor kunnen bepaalde acties die de Arduinio moet uitvoeren beïnvloed worden. Zo zou voor ons concept de sensor geplaatst kunnen worden op het bureau waar de student zijn huiswerk zal uitvoeren, hierdoor kan ons concept device uit zich zelf communiceren met de student en het voorgeprogameerde progamma starten, zonder dat de student hiervoor iets hoeft te doen.
+
+
 
 ## Probleem opdelen
 
