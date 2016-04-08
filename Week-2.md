@@ -1,10 +1,13 @@
 ## Arduino vs. Q Edison
 
 * Laat de LED knipperen op de Q Edison én op de ingebouwde LED op een Arduino.
+![Slow](https://scontent-ams3-1.xx.fbcdn.net/hphotos-xpf1/v/t1.0-9/12987235_1039336009492822_3091034225117071863_n.jpg?oh=3541bd7a9e5bb890f9f854ffdd5e5c57&oe=57C04E11)
 
 * Laat bij beiden de LED snel knipperen
- 
+![Fast](https://scontent-ams3-1.xx.fbcdn.net/hphotos-xal1/v/t1.0-9/12963767_1039336012826155_1495660476925480461_n.jpg?oh=13f969027185c62f7bdf52f56b508659&oe=57B69D2B) 
+
 * Laat bij beiden de LED een morse-code bericht uitzenden
+![Morse](https://scontent-ams3-1.xx.fbcdn.net/hphotos-xpf1/t31.0-8/12984047_1039336016159488_9955699351645226_o.jpg)
 
 * wat zou je nodig hebben om de LEDs op de Q Edison en Arduino synchroon te laten knipperen? Elke student verzint en beschrijft één andere oplossing
 
@@ -21,7 +24,9 @@
 
 * Identificeer en beschrijf een aanname die je doet
 
+
 * Bedenk een testopstelling om je aanname te falsifiëren; te bewijzen dat je ongelijk hebt
+
 
 
 ***
