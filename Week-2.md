@@ -11,7 +11,10 @@
 
 * wat zou je nodig hebben om de LEDs op de Q Edison en Arduino synchroon te laten knipperen? Elke student verzint en beschrijft één andere oplossing
 
+Geen idee? Maar, out of the box denkende zal ik een Piezo plaatsen op de Arduinio die een geluidje laat afgaan. Hierdoor ben ik in de staat de q-edison te laten reageren op geluid. Waardoor ik staat ben de Q-Edison zijn led te laten afgaan bij gehoor van geluid. Op de Arduinio zal ik de LED en Piezo tegelijkertijd laten afgaan voor het gesynchroniseerde effect.
+
 * Wat zijn de overeenkomsten en verschillen tussen de Q Edison en de Arduino? 
+Het uiterlijk en de hardware, Plus het feit dat de Arduinio te customizen is, waarbij je het met de q-edison moet doen met de riemen die je hebt.
 
 ## Arduino: can you feel me?
 * Kies vijf concrete sensoren om te verkennen. Beschrijf wat ze kunnen en wat je ermee zou kunnen voor jouw concept
