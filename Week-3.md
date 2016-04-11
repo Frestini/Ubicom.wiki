@@ -19,14 +19,41 @@
 
 ## Sensor, open u!
 
-> Elke student gaat aan de slag om één (unieke) sensor te laten werken. Dit gaat naast het werk om een testbaar prototype te maken, om je concept te verbeteren. Handig zou zijn om deze werkende sensor te gebruiken in je test.
-
-> In je verslag zet je:
+_Touch sensor_
 
 * Wat heb je nodig om de sensor te laten werken?
+
+Arduinio Uno
+
+Computer met software
+
+Touch sensor
+
+Kabels
+
+Led's
+
 * Hoe weet je dat je sensor werkt?
+
+Via de serial monitor binnen de ontwerpsoftware van arduinio kan je zien, mits geprogrammeerd(digital write), hoe de touch sensor via waardes reageert op de acties die worden uitgevoerd. Om te testen of de Arduinio daadwerkelijk de acties uitvoert die geprogameerd zijn zal ik gebruik maken van een LED. Wanneer de sensor is ingedrukt gaat het lampje branden.
+
 * Beschrijf de technische eigenschappen van deze sensor
+
+Merk: CATALEX
+
+Voltage: 5V
+
+Breedte: 2,4 mm
+
+Hoogte: 2,8 mm
+
+Aansluitingen: 3 (Power 5v, Ground, Output)
+
+Reageersnelheid: 60ms op 5v
+
 * Wat is een alternatief, als je het niet aan de praat krijgt?
+
+Hot-wiren, Als de sensor niet werkt naar behoren kan het via deze methode(als resultaat) toch werken, door de draden tegen elkaar te houden onstaat net als bij de touch sensor een circuit. Deze kan direct op de led worden aangesloten om het gewenste resultaat te faken. Ook kan de arduinio zelf het circuit lezen als gebruik word gemaakt van de In -en -output hiervan(zelf aangeven op Arduinio).
 
 ## Na input komt...
 
