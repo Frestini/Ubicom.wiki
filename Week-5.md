@@ -9,18 +9,9 @@
 
 ## Stip aan de horizon 2
 
-> De "pivot" is een begrip uit Lean Startup. In grote lijnen betekent het dat je met je opgebouwde kennis en technologie een compleet nieuw concept opzet. Dit in het geval dat je concept niet blijkt te werken.`
+* Bedenk voor jullie concept een mogelijke pivot. 
 
-> Bedenk voor jullie concept een aantal mogelijke pivots. Rangschik ze op mogelijk succes. Ontdek in welk deel van jullie bestaande kennis, concept en technologie de grootste waarde ligt. Kun je die nog versterken?
-> Handvatten voor het bedenken van pivots: de periodic table of enchantment of lijst van branches en beroepen
-
-> Voorbeelden van pivots
-
-> Pinterest, Twitter, Android, Groupon, Nokia
-> 14 famous pivots
-> 15 greatest tech pivots
-> 11 pivots
-> door te bedenken hoe je dezelfde apparatuur en kennis op een andere manier kunt inzetten, ontdek je welke aspecten waardevol zijn. En dat kan jou weer helpen om voortaan bij het ontwerp (of resterende schoolwerk) te focussen op waardevolle producten.
+Doormiddel van de Lumi te koppelen aan sleeptime applicaties is de Lumi ook in staat om mensen te helpen bij het vers opstaan uit bed. Doordat de Lumi gebruikt maakt van RGB-led’s omgeven door een lichtdoorlatende kubus kan gespeeld worden met de lichtintensiteit van de led’s. Door de leds zo aftestellen binnen de Lumi kan een natuurlijk lichtpatroon geprogrammeerd(zonsopgang)  worden waardoor de gebruiker frisser uit zijn bed uitkomt.
 
 ## Arduino - pc interface
 
