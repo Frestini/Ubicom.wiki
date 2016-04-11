@@ -63,22 +63,38 @@ Student word in een studieomgeving  geplaatst(met eigen laptop) en krijgt een op
 
 * beschrijf de variabelen
 
+Tijd om te voltooien van opdracht.
+
+Website's waardoor de student afgeleid kan worden zijn voor ieder verschillend.
+
+Tijdsdruk om de opdracht te voltooien heeft invloed op maken opdracht.
+
+
+* beschrijf manieren waarop het fout kan gaan
+
 Student dwaalt af op zijn computer.
 
 Student dwaalt af door gebeurtenissen in zijn omgeving.
 
 Student snapt opdracht niet.
 
-Tijd om te voltooien van opdracht.
-
 Spanningsboog van student is korter of langer dan andere studenten.
 
 
-* beschrijf manieren waarop het fout kan gaan
-
-
-
-
-
 * beschrijf meer dan vijf verschillende testopstellingen, waarbij je verschillende zintuigen en sensoren gebruikt
+
+Student maakt opdracht waarbij verschillende lichtjes worden gebruikt om te kijken of dit invloed heeft op zijn focus.
+
+Student word gevolgd tijdens het maken van zijn opdracht en word onderbroken wanneer hij afdwaalt
+
+Student maakt een enegizer om te zien wat dit doet met student zijn spanningsboog.
+
+Student zijn beweging word gevolgd om te zien hoe actief hij beweegt tijdens het maken van opdracht.
+
+Omgevingsfactoren worden gemeten om te kijken of dit invloed heeft op student zijn focus.
+
+
+
 * bedenk zelf een (binnen je team) unieke manier om je testontwerp nog te verfijnen/professionaliseren.
+
+Naast het gebruik van verschillende kleuren licht spelen met de insentiteit hiervan. Een Pulsende lichtbron heeft waarschijnlijk een andere invloed op gebruiker dan een knipperend licht.
