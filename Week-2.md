@@ -48,10 +48,13 @@ Deze sensor meet de hartslag van de persoon die hem gebruikt. Door gebruik te ma
 
 * Identificeer en beschrijf een aanname die je doet
 
+Student raakt tijdens het studeren afgeleid en dwaalt af op zijn computer naar het voor hem veel interessante internet.
+Door middel van een energizer word de student zijn focus weer naar het huiswerk geleid, waardoor hij van zijn internet behoefte word afgehaald en weer verder zijn huiswerk maakt.
 
 
 * Bedenk een testopstelling om je aanname te falsifiëren; te bewijzen dat je ongelijk hebt
 
+Student word in een studieomgeving  geplaatst(met eigen laptop) en krijgt een opdracht toegelegd waarbij hij verschillende opdrachten moet voltooien, de opdrachten lijken naar websites waarbij bekend is dat het afdwaal niveau hoog is. Als de student afdwaalt en andere content word bekeken dan de bedoeling is word hij gewezen op zijn werk dat hij verder moet gaan d.m.v. energizer
 
 
 ***
@@ -59,6 +62,19 @@ Deze sensor meet de hartslag van de persoon die hem gebruikt. Door gebruik te ma
 ## Testontwerp
 
 * beschrijf de variabelen
+
+Student dwaalt af op zijn computer.
+Student dwaalt af door gebeurtenissen in zijn omgeving.
+Student snapt opdracht niet.
+Tijd om te voltooien van opdracht.
+Spanningsboog van student is korter of langer dan andere studenten.
+
+
 * beschrijf manieren waarop het fout kan gaan
+
+
+
+
+
 * beschrijf meer dan vijf verschillende testopstellingen, waarbij je verschillende zintuigen en sensoren gebruikt
 * bedenk zelf een (binnen je team) unieke manier om je testontwerp nog te verfijnen/professionaliseren.
