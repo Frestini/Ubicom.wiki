@@ -64,9 +64,13 @@ Student word in een studieomgeving  geplaatst(met eigen laptop) en krijgt een op
 * beschrijf de variabelen
 
 Student dwaalt af op zijn computer.
+
 Student dwaalt af door gebeurtenissen in zijn omgeving.
+
 Student snapt opdracht niet.
+
 Tijd om te voltooien van opdracht.
+
 Spanningsboog van student is korter of langer dan andere studenten.
 
 
