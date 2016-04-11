@@ -11,23 +11,6 @@ Doormiddel van de Lumi te koppelen aan sleeptime applicaties is de Lumi ook in s
 
 ## Arduino - pc interface
 
-> Laat je arduino automatisch reageren op commando's uit je computer. Gebruik de camera, twitter of IFTTT om je prototype aan te sturen én te laten reageren.
+void loop heb ik even verwijderd om de rest van de code zichtbaar te maken, hierin kunnen de gemaakte fucties worden opgeroepen als heartbeat();, de Arduinio reageerd hierop door het aangesloten ledje door middel van licht een digitale hartslag simuleert. 
 
-> Verschillende wegen leiden naar Rome. In je arduino software zit Firmata als programma al ingebakken. Dit maakt van je arduino een domme slaaf, die luistert naar commando's over uit je computer. Een Quick & Dirty manier om dit te laten werken, is met de firmata testapp. Installeer uit je Arduino programma de Firmata firmware en gebruik de testapp om aan te sturen en uit te lezen.
-
-> Een andere manier is om Arduino direct via serial te laten praten met Processing. Velen gingen jou voor.
-
-> Als derde manier kun je nog node red installeren i.c.m. Firmata. 
-> Voor avonturiers!
-> installeer eerste nodejs
-> zeg "ja" als er Xcode tools moeten worden geinstalleerd
-> installeer dan via NPM node-red
-
-> sudo npm install -g node-red
-> installeer dan de Arduino nodes voor node-red:
-
-> sudo npm install -g node-red-node-arduino
-> start node-red
-
-> node-red
-> bezoek op je browser http://localhost:1880
+![Pc interface](https://fbcdn-sphotos-e-a.akamaihd.net/hphotos-ak-xft1/t31.0-8/12998418_1041151662644590_541140952367733952_o.jpg)
