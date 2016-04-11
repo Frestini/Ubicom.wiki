@@ -2,7 +2,6 @@
 
 Zie Teamverslag!
 
-***
 
 ## Voorbij het vacuum
 
